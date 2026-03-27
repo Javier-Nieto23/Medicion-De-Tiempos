@@ -28,15 +28,15 @@ namespace Medicion_de_Tiempos
             if (e.KeyCode == Keys.Enter)
             {
                 e.SuppressKeyPress = true; // Evitar el sonido de beep
+
+
                 button1_Click(sender, e); // Llamar al método de login
             }
         }
 
-        private void Login_Load(object sender, EventArgs e)
-        {
 
-        }
         private void button2_Click(object sender, EventArgs e)
+
         {
             // Close application
             Application.Exit();
